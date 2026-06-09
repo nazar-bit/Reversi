@@ -1,1 +1,1 @@
-Student project in CTU FEE utilizing the different EFG (Extensive format games) desicion making algorithms such as minimax and minimax with AlphaBeta pruning and sorting algorithms.
+Student project in CTU FEE. AI agent for the Reversi game, utilizing the different EFG (Extensive format games) decision making algorithms such as minimax and minimax with AlphaBeta pruning and sorting algorithms.
